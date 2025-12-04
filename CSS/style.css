@@ -1,0 +1,110 @@
+.img-logo{
+width: 120px;
+height: 120px;
+}
+
+
+.carousel-item img{
+    height: 700px;
+    object-fit: cover;
+
+}
+
+
+
+.nav-item a:hover{
+    transform: translateY(-3px);
+    color: white;
+
+}
+
+
+.img-box:hover{
+    transition:0.5 ease-out;
+    transform: scale(1.03);
+}
+
+.img-box{
+max-width: 500px;
+}
+
+.img-box:hover{
+    transition:0.5 ease-out;
+    transform: scale(1.03);
+}
+
+.line2 >div,.line1 >div{
+box-shadow: 2px 2px 5px 2px grey;
+margin: 20px; 
+padding: 10px;
+width: 400px;
+height: auto;
+border-radius: 5px;
+}
+
+.line1 >div:hover{
+    transition:0.5 ease-out;
+    transform: scale(1.03);
+}
+
+.line2 >div:hover{
+    transition:0.5 ease-out;
+    transform: scale(1.03);
+}
+
+.img-style{
+max-width: 400px;
+padding: 20px;
+}
+
+.card{
+width: 400px;
+gap: 50px;
+
+}
+
+.product{
+display: flex;
+gap: 50px;
+
+}
+
+.product >div:hover{
+    transition:0.5 ease-out;
+    transform: scale(1.03);
+}
+
+.product .img-style:hover{
+    transition:0.5 ease-out;
+    transform: scale(1.03);
+}
+
+::-webkit-scrollbar{
+width: 12px;
+}
+
+::-webkit-scrollbar-track{
+background-color: white;
+}
+
+::-webkit-scrollbar-thumb{
+background-color: #FFD700;
+border-radius: 6px;
+
+}
+
+.img-footer2{
+    padding: 0px;
+height: 400px;
+
+}
+
+.footer_bg{
+background: url( );
+}
+
+
+
+
+
+
